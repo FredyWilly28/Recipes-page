@@ -1,0 +1,200 @@
+@font-face{
+    font-family: 'Outfit-VariableFont1';
+    src: 
+       local('Outfit-VariableFont1'),
+       url('assets/fonts/outfit/Outfit-VariableFont_wght.ttf') format('truetype');
+    font-weight: 400;
+    font-style: normal;
+    font-display: swap;
+}
+
+@font-face{
+    font-family: 'YoungSerif-Regular';
+    src:  
+       local('YoungSerif-Regular'),
+       url('assets/fonts/young-serif/YoungSerif-Regular.ttf') format('truetype');
+    font-style: normal;
+    font-weight: 400;
+    font-display: swap;
+}
+
+:root{
+    --PRIMARY-COLOR:hsl(332, 51%, 32%);
+    --SECONDARY-FONT:'YoungSerif-Regular', sans-serif;
+    --BORDER-RADIUS: 10px;
+    --TEXT-CAPITALIZE: capitalize;
+    --BORDER-BOTTOM: 1px solid rgba(0, 0, 0, 0.2);
+    --PADDING-TABLE: 1rem;
+    --ALIGN-TABLE: left;
+    --BULLET-POSITION: inside;
+    --COLOR-PARAGRAPH: hsl(30, 10%, 34%) ;
+}
+
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body,html{
+    font-family: 'Outfit-VariableFont1', sans-serif;
+    background-color: hsl(330, 100%, 98%);
+    font-size: 16px;
+}
+
+.main-container{
+    width: 90%;
+    max-width: 700px;
+    margin: 2rem auto;
+    padding: 2rem;
+    background-color: #fff;
+    border-radius: var(--BORDER-RADIUS);
+    font-size: 16px;
+}
+
+.main-container img{
+    max-width: 100%;
+    border-radius: var(--BORDER-RADIUS);
+}
+
+.main-container h1{
+    font-family: var(--SECONDARY-FONT);
+    font-weight: 500;
+    font-size: clamp(24px, 5vw, 32px);/*minimum size,normal size, maximum size*/
+    text-transform: var(--TEXT-CAPITALIZE);
+    margin-top: 0.9rem;
+    margin-bottom: 0.7rem;
+}
+
+.main-container p{
+    color: hsl(30, 10%, 34%);
+    margin-bottom: 0.7rem;
+}
+
+.preparation{
+    background-color: hsl(330, 100%, 98%);
+    padding: 1.5rem;
+    border-radius: var(--BORDER-RADIUS);
+}
+
+.preparation ul{
+    list-style-position: var(--BULLET-POSITION);
+}
+
+.preparation h3{
+    font-size: 15px;
+    margin-bottom: 0.7rem;
+    color:var(--PRIMARY-COLOR);
+}
+
+.preparation h3::first-letter{
+    text-transform: var(--TEXT-CAPITALIZE);
+}
+
+.preparation ul li{
+    font-size: 15px;
+    line-height: 1.6;
+    color:var(--COLOR-PARAGRAPH) ;
+}
+
+.bold{
+    font-weight: 800;
+    color: #000;
+}
+
+.main-container .ingredients{
+    font-family:var(--SECONDARY-FONT) ;
+    font-weight: 400;
+    font-size: 1.5rem;
+    text-transform: var(--TEXT-CAPITALIZE);
+    margin: 1rem 0;
+    color: var(--PRIMARY-COLOR);
+}
+
+.main-container .ingredients-list{
+    list-style-position: var(--BULLET-POSITION);
+}
+
+hr{
+   margin: 1.5rem 0;
+}
+
+.main-container .ingredients-list li{
+    font-size: 15px;
+    line-height: 1.6;
+    color:var(--COLOR-PARAGRAPH) ;   
+}
+
+hr{
+   opacity: 0.2;
+}
+
+.main-container .instructions{
+    font-family: var(--SECONDARY-FONT);
+    font-size: 1.5rem;
+    font-weight: 500;
+    margin: 1rem 0;
+    text-transform: var(--TEXT-CAPITALIZE);
+    color: var(--PRIMARY-COLOR);
+}
+
+.main-container .instructions-list{
+    list-style-position: var(--BULLET-POSITION);
+}
+
+.main-container .instructions-list li{
+    line-height: 1.5;
+    margin-bottom: 0.5rem;
+    font-size: 15px;
+    color:var(--COLOR-PARAGRAPH) ;
+}
+
+.main-container .instructions-list li::marker{
+    color:var(--PRIMARY-COLOR);
+    font-weight: 700;
+}
+
+.main-container .nutrition{
+    font-family:var(--SECONDARY-FONT) ;
+    font-weight: 400;
+    font-size: 1.5rem;
+    text-transform: var(--TEXT-CAPITALIZE);
+    margin: 0.5rem 0;
+    color: var(--PRIMARY-COLOR);   
+}
+
+.main-container .nutrition-table{
+    width:100% ;
+    border-collapse: collapse;
+    text-align: var(--ALIGN-TABLE);
+}
+
+.main-container .nutrition-table #table-header{
+    text-align: var(--ALIGN-TABLE);
+}
+
+.main-container .nutrition-table td {
+   border-bottom: var(--BORDER-BOTTOM);
+   padding: var(--PADDING-TABLE);
+   color:var(--COLOR-PARAGRAPH);
+}
+
+.main-container .nutrition-table th{
+    border-bottom:var(--BORDER-BOTTOM);
+    padding: var(--PADDING-TABLE);
+    text-transform: var(--TEXT-CAPITALIZE);
+}
+
+.main-container .nutrition-table tbody tr td:first-child{
+    text-transform: var(--TEXT-CAPITALIZE);
+    font-weight: 600;
+}
+
+.main-container .nutrition-table tbody tr td:last-child{
+    color:hsl(14, 45%, 36%) ;
+    font-weight: 700;
+}
+
+
+
+
